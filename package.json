@@ -1,0 +1,17 @@
+{
+  "name": "fortex-ultimate-bot",
+  "version": "3.1.0",
+  "description": "Fortex Ultimate Discord bot: moderation, tickets, AutoMod, Gemini AI and secure web dashboard",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
